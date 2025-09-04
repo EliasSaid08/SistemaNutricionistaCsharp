@@ -1,0 +1,14 @@
+C:\Users\NEW GAME\Downloads\WinFormTP\SistemaNutricionista\bin\Debug\net7.0-windows\SistemaNutricionista.exe
+C:\Users\NEW GAME\Downloads\WinFormTP\SistemaNutricionista\bin\Debug\net7.0-windows\SistemaNutricionista.deps.json
+C:\Users\NEW GAME\Downloads\WinFormTP\SistemaNutricionista\bin\Debug\net7.0-windows\SistemaNutricionista.runtimeconfig.json
+C:\Users\NEW GAME\Downloads\WinFormTP\SistemaNutricionista\bin\Debug\net7.0-windows\SistemaNutricionista.dll
+C:\Users\NEW GAME\Downloads\WinFormTP\SistemaNutricionista\bin\Debug\net7.0-windows\SistemaNutricionista.pdb
+C:\Users\NEW GAME\Downloads\WinFormTP\SistemaNutricionista\obj\Debug\net7.0-windows\SistemaNutricionista.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\NEW GAME\Downloads\WinFormTP\SistemaNutricionista\obj\Debug\net7.0-windows\SistemaNutricionista.AssemblyInfoInputs.cache
+C:\Users\NEW GAME\Downloads\WinFormTP\SistemaNutricionista\obj\Debug\net7.0-windows\SistemaNutricionista.AssemblyInfo.cs
+C:\Users\NEW GAME\Downloads\WinFormTP\SistemaNutricionista\obj\Debug\net7.0-windows\SistemaNutricionista.csproj.CoreCompileInputs.cache
+C:\Users\NEW GAME\Downloads\WinFormTP\SistemaNutricionista\obj\Debug\net7.0-windows\SistemaNutricionista.dll
+C:\Users\NEW GAME\Downloads\WinFormTP\SistemaNutricionista\obj\Debug\net7.0-windows\refint\SistemaNutricionista.dll
+C:\Users\NEW GAME\Downloads\WinFormTP\SistemaNutricionista\obj\Debug\net7.0-windows\SistemaNutricionista.pdb
+C:\Users\NEW GAME\Downloads\WinFormTP\SistemaNutricionista\obj\Debug\net7.0-windows\SistemaNutricionista.genruntimeconfig.cache
+C:\Users\NEW GAME\Downloads\WinFormTP\SistemaNutricionista\obj\Debug\net7.0-windows\ref\SistemaNutricionista.dll
